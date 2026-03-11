@@ -43,5 +43,5 @@ Currently, I am looking for internship opportunities in backend development, sof
 ---
 
 ## 📫 Connect with me
-LinkedIn: www.linkedin.com/in/ömerakçakaya
+LinkedIn: www.linkedin.com/in/omer-akcakaya
 GitHub: https://github.com/Dubomr

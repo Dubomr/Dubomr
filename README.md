@@ -1,44 +1,66 @@
 # Hi 👋, I'm Ömer
 
-🎓 Computer Engineering student at MEF University  
+🎓 Computer Engineering Student
 🤖 Minor in Data Science and Artificial Intelligence  
-💻 Backend Developer | Java & Python  
+💻 Software Developer | Java, Python & Linux  
 
 ---
 
 ## 🚀 About Me
-I am passionate about backend development and building scalable, data-driven software systems. I enjoy working on real-world projects, solving complex problems, and continuously improving my software engineering skills.
 
-I have experience in Java, Python, and SQL, and a strong foundation in object-oriented programming, algorithms, and data structures. I am especially interested in system design, backend technologies, and AI-driven applications.
+I am a Computer Engineering student pursuing a minor in Data Science and Artificial Intelligence. My interests include software development, Linux systems, networking, and artificial intelligence.
 
-Currently, I am looking for internship opportunities in backend development, software engineering, and AI.
+Alongside my experience with Java and Python, I have gained practical knowledge of Linux operating systems, system administration, and networking through hands-on internship experience. I enjoy building real-world projects, solving technical challenges, and continuously expanding my knowledge of software and systems.
+
+I am particularly interested in backend development, Linux-based environments, networking technologies, and AI-driven applications.
 
 ---
 
 ## 🛠️ Tech Stack
-- Java  
-- Python  
-- SQL  
-- JavaScript  
-- Backend Development  
-- REST APIs  
-- Object-Oriented Programming  
-- Data Structures & Algorithms  
+
+### Programming Languages
+- Java
+- Python
+- C
+- SQL
+
+### Operating Systems & Networking
+- Linux (Ubuntu, CentOS)
+- Networking Fundamentals
+
+### Technologies & Tools
+- OpenCV
+- MediaPipe
+- Pygame
+- Git
+
+### Core Concepts
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- System Administration
+- Backend Development
 
 ---
 
 ## 📌 Featured Projects
-🔹 Dictionary Search Application  
+
+🔹 Hand-Controlled Mini Games (Computer Vision)  
+🔹 LZW File Compression & Decompression System  
+🔹 Tetris-2048 Game  
 🔹 Smart Recipe Recommendation System  
+🔹 Dictionary Search Application  
 🔹 Space Game (Java Swing)  
 🔹 SimpleCPU Design  
 
 ---
 
 ## 🌱 Currently Learning
-- Spring Boot  
-- Scalable backend systems  
-- AI-powered recommendation systems  
+
+- Linux System Administration
+- Computer Networks
+- Spring Boot
+- Data Science & Artificial Intelligence
+- Scalable Backend Systems
 
 ---
 

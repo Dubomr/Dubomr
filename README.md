@@ -1,69 +1,52 @@
-# Hi 👋, I'm Ömer
+# Hi, I'm Ömer 👋
 
-🎓 Computer Engineering Student
-🤖 Minor in Data Science and Artificial Intelligence  
-💻 Software Developer | Java, Python & Linux  
+**Computer Engineering student at MEF University** · Minor in Data Science & Artificial Intelligence  
+Backend development · Linux & networking · Data science & AI
 
----
-
-## 🚀 About Me
-
-I am a Computer Engineering student pursuing a minor in Data Science and Artificial Intelligence. My interests include software development, Linux systems, networking, and artificial intelligence.
-
-Alongside my experience with Java and Python, I have gained practical knowledge of Linux operating systems, system administration, and networking through hands-on internship experience. I enjoy building real-world projects, solving technical challenges, and continuously expanding my knowledge of software and systems.
-
-I am particularly interested in backend development, Linux-based environments, networking technologies, and AI-driven applications.
+I like understanding systems end to end: from logic gates and Linux servers to algorithms and machine learning. Right now I'm a research scholar on a project building a Turkish large language model with knowledge graphs, and I keep building projects in Java and Python.
 
 ---
 
-## 🛠️ Tech Stack
+## 💼 Experience
 
-### Programming Languages
-- Java
-- Python
-- C
-- SQL
-
-### Operating Systems & Networking
-- Linux (Ubuntu, CentOS)
-- Networking Fundamentals
-
-### Technologies & Tools
-- OpenCV
-- MediaPipe
-- Pygame
-- Git
-
-### Core Concepts
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- System Administration
-- Backend Development
+- **Undergraduate Research Scholar** · MEF University · Nov 2026 – present  
+  Turkish large language model enhanced with knowledge graphs. Building knowledge graphs from Wikidata and DBpedia and extracting subject–predicate–object triples for the NLP pipeline.
+- **Service Department Intern** · Odine Solutions · Jun – Jul 2026  
+  Linux system administration and networking: Ubuntu/CentOS, systemd, LVM/RAID, TCP/IP, DNS, SSH hardening, Docker, troubleshooting with journalctl, Wireshark and tcpdump.
 
 ---
 
 ## 📌 Featured Projects
 
-🔹 Hand-Controlled Mini Games (Computer Vision)  
-🔹 LZW File Compression & Decompression System  
-🔹 Tetris-2048 Game  
-🔹 Smart Recipe Recommendation System  
-🔹 Dictionary Search Application  
-🔹 Space Game (Java Swing)  
-🔹 SimpleCPU Design  
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Hand-Controlled Mini Games](https://github.com/Dubomr/HandGames) | Three webcam games controlled by hand tracking, including a Random Forest gesture classifier | Python, OpenCV, MediaPipe, scikit-learn, Pygame |
+| [LZW Compression](https://github.com/Dubomr/LZW-Image-Compression) | Lossless LZW compression for text and images; difference coding raises the saving to 29.8% on a test image | Python, NumPy, Pillow, Tkinter |
+| [Dictionary Search](https://github.com/Dubomr/DictionarySearchProject) | Searches a 42,052-entry dictionary with linear, binary and hash-table search built from scratch | Java, Swing |
+| [SimpleCPU](https://github.com/Dubomr/SimpleCpu) | 8-bit multi-cycle CPU designed at logic-gate level with a custom 4-instruction ISA | Logisim |
+| [Tetris-2048](https://github.com/Dubomr/Tetris-2048) | Puzzle game that merges Tetris with 2048 tile merging | Python, Pygame, NumPy |
+| [Space Game](https://github.com/Dubomr/SpaceGame) | 2D arcade shooter with login, difficulty selection and game statistics | Java, Swing |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** Java · Python · SQL · C · JavaScript  
+**Linux & Systems:** Ubuntu · CentOS · systemd · LVM · RAID · Bash · shell scripting  
+**Networking:** TCP/IP · DNS · DHCP · routing · NAT · SSH · Wireshark · tcpdump  
+**AI & Data:** LLMs · NLP · knowledge graphs (Wikidata, DBpedia) · scikit-learn · NumPy · pandas · OpenCV · MediaPipe  
+**Tools:** Git · GitHub · Docker · OpenShift (intro) · VS Code · Pygame · Tkinter · Java Swing
 
 ---
 
 ## 🌱 Currently Learning
 
-- Linux System Administration
-- Computer Networks
-- Spring Boot
-- Data Science & Artificial Intelligence
-- Scalable Backend Systems
+- Spring Boot and backend development
+- Operating systems and computer networks
+- Large language models and knowledge graphs
 
 ---
 
-## 📫 Connect with me
-LinkedIn: www.linkedin.com/in/omer-akcakaya
-GitHub: https://github.com/Dubomr
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/omer-akcakaya) · [GitHub](https://github.com/Dubomr)

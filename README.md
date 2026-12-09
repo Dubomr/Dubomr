@@ -5,6 +5,8 @@ Backend development · Linux & networking · Data science & AI
 
 I like understanding systems end to end: from logic gates and Linux servers to algorithms and machine learning. Right now I'm a research scholar on a project building a Turkish large language model with knowledge graphs, and I keep building projects in Java and Python.
 
+🖥️ **Portfolio:** [dubomr.github.io](https://dubomr.github.io): my portfolio as a small desktop OS in the browser. Boot it, open the terminal, run my SimpleCPU emulator or play Tetris-2048.
+
 ---
 
 ## 💼 Experience
@@ -20,6 +22,7 @@ I like understanding systems end to end: from logic gates and Linux servers to a
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [Portfolio website](https://dubomr.github.io) | Desktop-style portfolio with a boot screen, window manager, read-only terminal and browser versions of my projects | JavaScript, HTML, CSS, Vite |
 | [Hand-Controlled Mini Games](https://github.com/Dubomr/HandGames) | Three webcam games controlled by hand tracking, including a Random Forest gesture classifier | Python, OpenCV, MediaPipe, scikit-learn, Pygame |
 | [LZW Compression](https://github.com/Dubomr/LZW-Image-Compression) | Lossless LZW compression for text and images; difference coding raises the saving to 29.8% on a test image | Python, NumPy, Pillow, Tkinter |
 | [Dictionary Search](https://github.com/Dubomr/DictionarySearchProject) | Searches a 42,052-entry dictionary with linear, binary and hash-table search built from scratch | Java, Swing |
@@ -49,4 +52,4 @@ I like understanding systems end to end: from logic gates and Linux servers to a
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/omer-akcakaya) · [GitHub](https://github.com/Dubomr)
+[Portfolio](https://dubomr.github.io) · [LinkedIn](https://www.linkedin.com/in/omer-akcakaya) · [GitHub](https://github.com/Dubomr)
